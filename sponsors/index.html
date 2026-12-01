@@ -66,10 +66,24 @@
 			align-items: center;
 		}
 
+		#ctf-itemized-options .sponsor-options-row {
+			grid-template-columns: minmax(0, 1fr) auto;
+			padding-inline: 16px;
+		}
+
+		#ctf-itemized-options .sponsor-options-cell:last-child {
+			justify-content: flex-end;
+			text-align: right;
+		}
+
 		.sponsor-options-checkmark {
 			color: #10b981;
 			justify-content: center;
 			text-align: center;
+		}
+
+		.sponsor-options-xmark {
+			color: #f87171;
 		}
 
 		.sponsor-options-row.ctf-tiers .sponsor-options-cell:not(:first-child) {
@@ -483,7 +497,11 @@
 						<div class="sponsor-options-cell" data-label="Duration">
 							1 hr
 						</div>
-						<div class="sponsor-options-cell" data-label="Food">—</div>
+						<div class="sponsor-options-cell" data-label="Food">
+							<svg class="sponsor-options-xmark" width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Not included">
+								<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+							</svg>
+						</div>
 					</div>
 
 					<div class="sponsor-options-row">
@@ -596,7 +614,11 @@
 						<div class="sponsor-options-cell" data-label="Feature">
 							Logo Featured on T-Shirt
 						</div>
-						<div class="sponsor-options-cell" data-label="Tier 1">—</div>
+						<div class="sponsor-options-cell" data-label="Tier 1">
+							<svg class="sponsor-options-xmark" width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Not included">
+								<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+							</svg>
+						</div>
 						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Tier 2">
 							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
 								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
@@ -608,7 +630,11 @@
 						<div class="sponsor-options-cell" data-label="Feature">
 							Resume Book of Competitors & Organizers
 						</div>
-						<div class="sponsor-options-cell" data-label="Tier 1">—</div>
+						<div class="sponsor-options-cell" data-label="Tier 1">
+							<svg class="sponsor-options-xmark" width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Not included">
+								<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+							</svg>
+						</div>
 						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Tier 2">
 							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
 								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
@@ -621,7 +647,7 @@
 				<strong>Note:</strong> Tier 2 includes 50% discount on CTF Itemized
 				Options
 			</div>
-			<div class="sponsor-options-wrapper">
+			<div class="sponsor-options-wrapper" id="ctf-itemized-options">
 				<div class="sponsor-table">
 					<div class="sponsor-options-title">CTF Itemized Options</div>
 					<div class="sponsor-options-table">
@@ -641,9 +667,10 @@
 
 						<div class="sponsor-options-row">
 							<div class="sponsor-options-cell" data-label="Option">
-								Company-sponsored CTF Challenge<br />
-								<small style="color: #9ca3af; font-size: 14px">(includes info of members who solved your
-									challenge)</small>
+								<span>
+									Company-sponsored CTF Challenge <small style="color: #9ca3af; font-size: 14px">(includes info of
+										members who solved your challenge)</small>
+								</span>
 							</div>
 							<div class="sponsor-options-cell cost-cell" data-label="Cost">
 								$2,000
