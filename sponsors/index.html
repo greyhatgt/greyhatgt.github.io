@@ -15,139 +15,39 @@
 	<link rel="stylesheet" href="../css/mobile.css" />
 	<style>
 		.sponsor-options-wrapper {
-			background: #0f0f10;
-			border: 1px solid #262626;
-			border-radius: 16px;
-			padding: 24px;
-			margin: 24px 0;
-			box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+			border-top: 1px solid #262626;
+			margin-top: 24px;
+			padding-top: 24px;
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) auto;
+			gap: 8px 16px;
+			align-items: baseline;
 		}
 
 		.sponsor-options-title {
 			font-size: 24px;
 			font-weight: 700;
 			color: #ffffff;
-			margin-bottom: 20px;
-			text-align: center;
-		}
-
-		.sponsor-options-table {
-			width: 100%;
-			border-collapse: collapse;
-		}
-
-		.sponsor-options-row {
-			display: grid;
-			grid-template-columns: 2fr 1fr 1fr 1fr;
-			gap: 16px;
-			padding: 12px 0;
-			border-bottom: 1px solid #262626;
-		}
-
-		.sponsor-options-row:last-child {
-			border-bottom: none;
-		}
-
-		.sponsor-options-header {
-			background: #1a1a1b;
-			border-radius: 8px;
-			padding: 16px;
-			font-weight: 700;
-			color: #06b6d4;
-			text-transform: uppercase;
-			letter-spacing: 0.5px;
-			font-size: 14px;
-		}
-
-		.sponsor-options-cell {
-			color: #d1d5db;
-			font-size: 16px;
-			display: flex;
-			align-items: center;
-		}
-
-		#ctf-itemized-options .sponsor-options-row {
-			grid-template-columns: minmax(0, 1fr) auto;
-			padding-inline: 16px;
-		}
-
-		#ctf-itemized-options .sponsor-options-cell:last-child {
-			justify-content: flex-end;
-			text-align: right;
-		}
-
-		.sponsor-options-checkmark {
-			color: #10b981;
-			justify-content: center;
-			text-align: center;
-		}
-
-		.sponsor-options-xmark {
-			color: #f87171;
-		}
-
-		.sponsor-options-row.ctf-tiers .sponsor-options-cell:not(:first-child) {
-			justify-content: center;
-			text-align: center;
-		}
-
-		.sponsor-options-row .sponsor-options-cell:nth-child(4) {
-			justify-content: center;
-			text-align: center;
-		}
-
-		.club-sponsor-description {
-			background: #1a1a1b;
-			border-radius: 8px;
-			padding: 20px;
-			color: #d1d5db;
-			font-size: 16px;
-			line-height: 1.6;
-			margin: 16px 0;
-		}
-
-		.club-sponsor-description strong {
-			color: #06b6d4;
-			font-weight: 700;
-		}
-
-		.sponsor-table {
 			margin: 0;
+			overflow-wrap: anywhere;
 		}
 
-		.sponsor-options-row.ctf-tiers {
-			grid-template-columns: 2fr 1fr 1fr;
-		}
-
-		.sponsor-options-row.ctf-tiers .sponsor-options-cell:first-child {
-			font-weight: 700;
-			color: #ffffff;
+		.sponsor-benefits {
+			line-height: 1.6;
 		}
 
 		.cost-cell {
 			font-weight: 700;
 			color: #06b6d4;
 			font-size: 18px;
+			justify-self: end;
+			white-space: nowrap;
 		}
 
-		.tier-cell {
-			font-weight: 700;
-			color: #f59e0b;
-			text-align: center;
-		}
-
-		.sponsor-note {
-			background: #1a1a1b;
-			border-left: 4px solid #f59e0b;
-			padding: 16px 20px;
-			margin: 16px 0;
-			border-radius: 0 8px 8px 0;
-			color: #d1d5db;
-			font-style: italic;
-		}
-
-		.sponsor-note strong {
-			color: #f59e0b;
+		.sponsor-options-wrapper > p,
+		.sponsor-options-wrapper > ul {
+			grid-column: 1 / -1;
+			margin: 0;
 		}
 
 		.current-sponsors {
@@ -234,82 +134,12 @@
 
 		@media (max-width: 768px) {
 			.sponsor-options-wrapper {
-				padding: 16px;
-				margin: 16px 0;
+				margin-top: 20px;
+				padding-top: 20px;
 			}
 
 			.sponsor-options-title {
 				font-size: 20px;
-				margin-bottom: 16px;
-			}
-
-			.sponsor-options-row {
-				display: block;
-				border: 1px solid #333;
-				border-radius: 8px;
-				margin-bottom: 12px;
-				padding: 16px;
-				background: #1a1a1b;
-			}
-
-			.sponsor-options-row.sponsor-options-header {
-				background: #262626;
-				font-weight: 700;
-				color: #06b6d4;
-				text-transform: uppercase;
-				letter-spacing: 0.5px;
-				font-size: 12px;
-			}
-
-			.sponsor-options-cell {
-				display: block;
-				padding: 8px 0;
-				border-bottom: 1px solid #333;
-				text-align: left;
-				justify-content: flex-start;
-			}
-
-			.sponsor-options-cell:last-child {
-				border-bottom: none;
-			}
-
-			.sponsor-options-cell:before {
-				content: attr(data-label);
-				font-weight: 700;
-				color: #06b6d4;
-				display: block;
-				margin-bottom: 4px;
-				font-size: 12px;
-				text-transform: uppercase;
-				letter-spacing: 0.5px;
-			}
-
-			.sponsor-options-row.sponsor-options-header .sponsor-options-cell:before {
-				display: none;
-			}
-
-			.sponsor-options-row.ctf-tiers {
-				display: block;
-			}
-
-			.sponsor-options-row.ctf-tiers .sponsor-options-cell:not(:first-child) {
-				text-align: left;
-				justify-content: flex-start;
-			}
-
-			.sponsor-options-row .sponsor-options-cell:nth-child(4) {
-				text-align: left;
-				justify-content: flex-start;
-			}
-
-			.club-sponsor-description {
-				padding: 16px;
-				font-size: 14px;
-			}
-
-			.sponsor-note {
-				padding: 12px 16px;
-				font-size: 14px;
 			}
 
 			.current-sponsors {
@@ -388,25 +218,6 @@
 			</div>
 
 			<div class="sponsor-card">
-				<img src="/sponsors/sponsorInfo/ValidinLogo.png" alt="Validin" class="sponsor-logo" />
-				<p class="sponsor-description">
-					Validin provides identity verification and authentication solutions
-					to help organizations secure their digital infrastructure and
-					protect against fraud.
-				</p>
-				<a href="https://www.validin.com" target="_blank" class="sponsor-link">Visit Website</a>
-			</div>
-
-			<div class="sponsor-card">
-				<img src="/sponsors/sponsorInfo/VerkadaLogo.png" alt="Verkada" class="sponsor-logo" />
-				<p class="sponsor-description">
-					Verkada builds cloud-based security solutions including cameras,
-					access control, and environmental sensors for modern organizations.
-				</p>
-				<a href="https://www.verkada.com" target="_blank" class="sponsor-link">Visit Website</a>
-			</div>
-
-			<div class="sponsor-card">
 				<img src="/sponsors/sponsorInfo/CrypticVectorLogo.svg" alt="Cryptic Vector" class="sponsor-logo" />
 				<p class="sponsor-description">
 					Cryptic Vector develops offensive cyber, disruptive electronics, and
@@ -449,9 +260,12 @@
 		<div class="callout">
 			<h3>Interested in sponsoring?</h3>
 			<p>
-				GreyHat, the student-run cybersecurity club at Georgia Institute of
-				Technology, is seeking sponsors and supporters for the 2026–2027
-				school year!
+				GreyHat, the largest cybersecurity club at Georgia Tech, is seeking
+				sponsors and supporters for the 2026–2027 school year! With 100+ active
+				members in computer science and engineering, and our online network of
+				nearly 2,000 students and alumni, our community could be a great
+				opportunity to recruit the next generation of security and software
+				engineers at your company!
 			</p>
 			<p>
 				This is a great opportunity to expose your organization to talented,
@@ -460,225 +274,46 @@
 			</p>
 			<p>
 				Specifically, we are looking for sponsors to deliver talks to
-				students, sponsor CTF problems/prizes, and fund snacks for our
-				meetings. We are also looking for industry partners who can help
-				mentor advanced students through semester-long projects.
+				students and sponsor CTF problems and prizes. We are also looking
+				for industry partners who can mentor advanced students through
+				semester-long projects.
 			</p>
 			<p>
-				Support can be given via a sponsorship or as a tax deductible gift.
+				Sponsorships and gifts are made through the Georgia Tech Foundation and are tax-deductible.
 			</p>
 			<p>
-				GreyHat is Georgia Tech’s largest cybersecurity club. With 100+ active
-				members in computer science and engineering, and our online network of
-				nearly 2,000 students and alumni, our community could be a great
-				opportunity to recruit the next generation of security and software
-				engineers at your company!
+				For more details, please email
+				<a href="mailto:sponsorships@greyhatgt.org">sponsorships@greyhatgt.org</a>.
 			</p>
-			<p>
-				Please email
-				<a href="mailto:greyhat.gt@gmail.com">greyhat.gt@gmail.com</a> for
-				more information.
-			</p>
-			<div class="sponsor-options-wrapper">
-				<div class="sponsor-options-title">Basic Options</div>
-				<div class="sponsor-options-table">
-					<div class="sponsor-options-row sponsor-options-header">
-						<div class="sponsor-options-cell">Option</div>
-						<div class="sponsor-options-cell">Cost</div>
-						<div class="sponsor-options-cell">Duration</div>
-						<div class="sponsor-options-cell">Food</div>
-					</div>
+			<section class="sponsor-options-wrapper">
+				<h4 class="sponsor-options-title">GreyHat and WreckCTF 2027 Sponsorship</h4>
+				<strong class="cost-cell">$2,000</strong>
+				<ul class="sponsor-benefits">
+					<li>Logo placement on GreyHat and WreckCTF T-shirts</li>
+					<li>Website placements and social media shoutouts</li>
+					<li>Resume Book of Members and WreckCTF Competitors</li>
+					<li>Recruiting info shared with GreyHat members and WreckCTF participants</li>
+					<li>One free chat or workshop</li>
+					<li>25% off additional chats or workshops</li>
+					<li>50% off a company-sponsored WreckCTF challenge</li>
+				</ul>
+			</section>
 
-					<div class="sponsor-options-row">
-						<div class="sponsor-options-cell" data-label="Option">Chat</div>
-						<div class="sponsor-options-cell cost-cell" data-label="Cost">
-							$1,000
-						</div>
-						<div class="sponsor-options-cell" data-label="Duration">
-							1 hr
-						</div>
-						<div class="sponsor-options-cell" data-label="Food">
-							<svg class="sponsor-options-xmark" width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Not included">
-								<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-							</svg>
-						</div>
-					</div>
+			<section class="sponsor-options-wrapper">
+				<h4 class="sponsor-options-title">Chat or Workshop</h4>
+				<strong class="cost-cell">$1,000</strong>
+				<p>
+					Host a one-hour chat or workshop with GreyHat members. We prefer our regular
+					meeting times on Tuesdays and Thursdays at 6:30 PM, and we can arrange
+					other days and times.
+				</p>
+			</section>
 
-					<div class="sponsor-options-row">
-						<div class="sponsor-options-cell" data-label="Option">
-							Workshop
-						</div>
-						<div class="sponsor-options-cell cost-cell" data-label="Cost">
-							$2,500
-						</div>
-						<div class="sponsor-options-cell" data-label="Duration">
-							1 hr+
-						</div>
-						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Food">
-							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
-								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-							</svg>
-						</div>
-					</div>
-				</div>
-			</div>
-			<p></p>
-			<p>
-				*Chat - connect with students right after Thursday meetings <br />
-				*Workshop - partner event for your company to directly present,
-				engage, & recruit
-			</p>
-			<p></p>
-			<div class="sponsor-options-wrapper">
-				<div class="sponsor-table">
-					<div class="sponsor-options-title">Itemized Options</div>
-					<div class="sponsor-options-table">
-						<div class="sponsor-options-row sponsor-options-header">
-							<div class="sponsor-options-cell">Option</div>
-							<div class="sponsor-options-cell">Cost</div>
-						</div>
-
-						<div class="sponsor-options-row">
-							<div class="sponsor-options-cell" data-label="Option">
-								Resume Book of Students
-							</div>
-							<div class="sponsor-options-cell cost-cell" data-label="Cost">
-								$500
-							</div>
-						</div>
-
-						<div class="sponsor-options-row">
-							<div class="sponsor-options-cell" data-label="Option">
-								Active Recruiting Info Distribution
-							</div>
-							<div class="sponsor-options-cell cost-cell" data-label="Cost">
-								$1,000
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-			<p></p>
-			<div class="sponsor-options-wrapper">
-				<div class="sponsor-table">
-					<div class="sponsor-options-title">Club Sponsor</div>
-					<div class="club-sponsor-description">
-						<strong>Cost: $1,500</strong><br /><br />
-						• Logo Featured on T-Shirt<br />
-						• 25% off Workshop & CTF Sponsorship Packages<br />
-						• Resume Book of Competitors & Organizers<br />
-						• Website Placements & Social Media Shoutouts
-					</div>
-				</div>
-			</div>
-
-			<p></p>
-
-			<div class="sponsor-options-wrapper">
-				<div class="sponsor-table">
-					<div class="sponsor-options-title">WreckCTF 2027</div>
-
-					<div class="sponsor-options-row sponsor-options-header ctf-tiers">
-						<div class="sponsor-options-cell">Wreck CTF Sponsor Tiers</div>
-						<div class="sponsor-options-cell tier-cell">Tier 1</div>
-						<div class="sponsor-options-cell tier-cell">Tier 2</div>
-					</div>
-
-					<div class="sponsor-options-row ctf-tiers">
-						<div class="sponsor-options-cell" data-label="Feature">Cost</div>
-						<div class="sponsor-options-cell cost-cell" data-label="Tier 1">
-							$1,000
-						</div>
-						<div class="sponsor-options-cell cost-cell" data-label="Tier 2">
-							$3,000
-						</div>
-					</div>
-
-					<div class="sponsor-options-row ctf-tiers">
-						<div class="sponsor-options-cell" data-label="Feature">
-							Website Placements & Social Media Shoutouts
-						</div>
-						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Tier 1">
-							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
-								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-							</svg>
-						</div>
-						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Tier 2">
-							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
-								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-							</svg>
-						</div>
-					</div>
-
-					<div class="sponsor-options-row ctf-tiers">
-						<div class="sponsor-options-cell" data-label="Feature">
-							Logo Featured on T-Shirt
-						</div>
-						<div class="sponsor-options-cell" data-label="Tier 1">
-							<svg class="sponsor-options-xmark" width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Not included">
-								<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-							</svg>
-						</div>
-						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Tier 2">
-							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
-								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-							</svg>
-						</div>
-					</div>
-
-					<div class="sponsor-options-row ctf-tiers">
-						<div class="sponsor-options-cell" data-label="Feature">
-							Resume Book of Competitors & Organizers
-						</div>
-						<div class="sponsor-options-cell" data-label="Tier 1">
-							<svg class="sponsor-options-xmark" width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Not included">
-								<path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-							</svg>
-						</div>
-						<div class="sponsor-options-cell sponsor-options-checkmark" data-label="Tier 2">
-							<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="Included">
-								<path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-							</svg>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="sponsor-note">
-				<strong>Note:</strong> Tier 2 includes 50% discount on CTF Itemized
-				Options
-			</div>
-			<div class="sponsor-options-wrapper" id="ctf-itemized-options">
-				<div class="sponsor-table">
-					<div class="sponsor-options-title">CTF Itemized Options</div>
-					<div class="sponsor-options-table">
-						<div class="sponsor-options-row sponsor-options-header">
-							<div class="sponsor-options-cell">Option</div>
-							<div class="sponsor-options-cell">Cost</div>
-						</div>
-
-						<div class="sponsor-options-row">
-							<div class="sponsor-options-cell" data-label="Option">
-								Distribution of Company Recruitment Info during CTF
-							</div>
-							<div class="sponsor-options-cell cost-cell" data-label="Cost">
-								$1,000
-							</div>
-						</div>
-
-						<div class="sponsor-options-row">
-							<div class="sponsor-options-cell" data-label="Option">
-								<span>
-									Company-sponsored CTF Challenge <small style="color: #9ca3af; font-size: 14px">(includes info of
-										members who solved your challenge)</small>
-								</span>
-							</div>
-							<div class="sponsor-options-cell cost-cell" data-label="Cost">
-								$2,000
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
+			<section class="sponsor-options-wrapper" id="ctf-itemized-options">
+				<h4 class="sponsor-options-title">Company-Sponsored WreckCTF Challenge</h4>
+				<strong class="cost-cell">$2,000</strong>
+				<p>Includes information about participants who solved your challenge.</p>
+			</section>
 		</div>
 	</section>
 
