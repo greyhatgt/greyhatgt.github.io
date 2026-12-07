@@ -1,5 +1,77 @@
 [
   {
+    "title": "Network Protocols II: SSL/TLS | GreyHatGT F26 Week 15 CTF Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "CTF Meeting"
+    ],
+    "date": "2026-12-01",
+    "id": "wa12TOXBPoE"
+  },
+  {
+    "title": "Building a Virtual SOC with Pedro Nunez | GreyHatGT F26 Week 13 General Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "General Meeting"
+    ],
+    "date": "2026-11-19",
+    "id": "1nuEkaYVL9E"
+  },
+  {
+    "title": "Networks and Wireshark | GreyHatGT F26 Week 12 CTF Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "CTF Meeting"
+    ],
+    "date": "2026-11-10",
+    "id": "dIZlGlDPFDA"
+  },
+  {
+    "title": "The Binance Incident | GreyHatGT F26 Week 11 General Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "General Meeting"
+    ],
+    "date": "2026-11-05",
+    "id": "TEKS2DbKHGY"
+  },
+  {
+    "title": "Oracles | GreyHatGT F26 Week 11 CTF Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "CTF Meeting"
+    ],
+    "date": "2026-11-03",
+    "id": "-Jl1Fvwmno4"
+  },
+  {
+    "title": "Intro to Pwn | GreyHatGT F26 Week 9 CTF Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "CTF Meeting"
+    ],
+    "date": "2026-10-20",
+    "id": "TFSY04BhbAU"
+  },
+  {
+    "title": "Beyond SQL Injections | GreyHatGT F26 Week 6 CTF Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "CTF Meeting"
+    ],
+    "date": "2026-09-29",
+    "id": "4uL5dctsL44"
+  },
+  {
+    "title": "Intro to Malware | GreyHatGT F26 Week 5 General Meeting",
+    "semester": "Fall 2026",
+    "tags": [
+      "General Meeting"
+    ],
+    "date": "2026-09-24",
+    "id": "AhKIDH_0Brk"
+  },
+  {
     "id": "unqKAULtZ0A",
     "title": "Disk Forensics | GreyHatGT S26 Week 12 CTF Meeting",
     "semester": "Fall 2026",
